@@ -6,7 +6,6 @@ Estudante de Engenharia Elétrica focado na integração entre hardware e softwa
 
 * **Bacharelado em Engenharia Elétrica** - Instituto Federal da Bahia (IFBA)
 * **Membro Discente** - GIPAR (Grupo de Inovação e Pesquisa em Automação e Robótica)
-* **Curso de Extensão** - Instalador de Sistemas de Armazenamento para Mini e Microgeração de Energia (IFBA)
 
 ## EXPERIÊNCIA PRÁTICA E PROJETOS
 
