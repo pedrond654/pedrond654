@@ -1,26 +1,24 @@
-## RESUMO PROFISSIONAL
+# Olá! 👋 Sou estudante de Engenharia Elétrica no IFBA.
 
-Estudante de Engenharia Elétrica focado na integração entre hardware e software. Experiência prática na construção de sistemas autônomos, desenvolvimento de APIs e arquiteturas de banco de dados. Orientado à execução técnica e ferramentas de linha de comando.
+Construo a ponte entre hardware e software. Meu foco está no desenvolvimento de sistemas embarcados, robótica autônoma e arquitetura backend. Gosto de atuar em toda a esteira do projeto: desde a montagem e simulação de circuitos físicos até a estruturação do banco de dados e APIs.
 
-## EDUCAÇÃO E PARTICIPAÇÃO ACADÊMICA
+## 🛠️ O que eu estou construindo
 
-* **Bacharelado em Engenharia Elétrica** - Instituto Federal da Bahia (IFBA)
-* **Membro Discente** - GIPAR (Grupo de Inovação e Pesquisa em Automação e Robótica)
+* **Robótica Autônoma:** Desenvolvedor no **Projeto NARA** (Cadeira de Rodas Autônoma), focando na integração de sistemas robóticos com **ROS 2 Jazzy** e Micro-ROS.
+* **Sistemas Embarcados:** Trabalho com ESP32, NVIDIA Jetson, C++ e simulação de circuitos (LTspice). Recentemente concluí a Residência Embarcatech (160h).
+* **Backend & Dados:** Desenvolvimento de APIs em **FastAPI** (Python) e estruturação de consultas complexas em **MySQL/SQLite3** para dashboards de controle de equipamentos.
 
-## EXPERIÊNCIA PRÁTICA E PROJETOS
+## 💻 Stack Principal
 
-* **Projeto NARA (Cadeira de Rodas Autônoma):** Desenvolvimento e integração de sistemas robóticos utilizando ROS 2 Jazzy.
-* **Desenvolvimento Back-end:** Estruturação e criação de APIs RESTful utilizando Python e o framework FastAPI, com gerenciamento local de banco de dados estruturado em SQLite3.
-* **Prototipagem e Hardware:** Construção de circuitos físicos, diagramação técnica e análise de sinais em sistemas embarcados.
+* **Linguagens:** C++, Python, SQL, MATLAB, LaTeX
+* **Robótica & Hardware:** ROS 2 (Jazzy), Micro-ROS, ESP32, NVIDIA Jetson, LTspice
+* **Backend:** FastAPI, MySQL, SQLite3
+* **Infra & Ferramentas:** Linux, Docker, Git/GitHub
 
-## HARD SKILLS
+## 🎓 Academia & Comunidade
 
-### Robótica e Sistemas Embarcados
-* **Frameworks:** ROS 2 (Jazzy), Micro-ROS
-* **Plataformas:** ESP32, NVIDIA Jetson
-* **Linguagens:** C++
+Sou ativo na pesquisa e no associativismo de engenharia:
 
-### Back-end e Infraestrutura
-* **Linguagens e Ferramentas:** Python, FastAPI, SQLite3
-* **Ambiente e Deploy:** Linux (Mint/XFCE), Docker, Git
-* **Documentação Técnica:** LaTeX
+* **IEEE Student Member:** Membro de conselhos técnicos incluindo *Power & Energy Society*, *Sensors Council* e *Robotics*. Atuo também como Webmaster do capítulo MTTS no IFBA-VDC.
+* **Pesquisa:** Membro discente do GIPAR (Grupo de Inovação e Pesquisa em Automação e Robótica).
+* **Ensino:** Monitor de Equações Diferenciais Ordinárias (EDO).
