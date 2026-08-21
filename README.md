@@ -19,6 +19,6 @@ Construo a ponte entre hardware e software. Meu foco está no desenvolvimento de
 
 Sou ativo na pesquisa e no associativismo de engenharia:
 
-* **IEEE Student Member:** Membro de conselhos técnicos incluindo *Power & Energy Society*, *Sensors Council* e *Robotics*. Atuo também como Webmaster do capítulo MTTS no IFBA-VDC.
+* **IEEE Student Member:** Membro de conselhos técnicos incluindo *Power & Energy Society*, *Sensors Council* e *Robotics*.
 * **Pesquisa:** Membro discente do GIPAR (Grupo de Inovação e Pesquisa em Automação e Robótica).
 * **Ensino:** Monitor de Equações Diferenciais Ordinárias (EDO).
