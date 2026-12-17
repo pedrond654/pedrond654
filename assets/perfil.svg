@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="52" role="img" aria-labelledby="title">
+  <title id="title">Estudante de Engenharia Elétrica • Membro do GIPAR • Automação com agentes de IA • Monitor de Equações Diferenciais • Membro estudantil do IEEE</title>
+  <style>
+    svg {fill:#8124cd}
+    text {font: bold 23px monospace}
+    .line {visibility:hidden}
+    .line:first-child {visibility:visible}
+    .caret {display:none; fill:#b42bff}
+    @media (prefers-color-scheme:dark) {
+      svg {fill:#ce91ff}
+      .caret {fill:#c452ff}
+    }
+    @media (max-width:490px) {.type {transform:scale(.88)}}
+    @media (max-width:415px) {.type {transform:scale(.75)}}
+    @media (max-width:355px) {.type {transform:scale(.65)}}
+    @media (max-width:305px) {.type {transform:scale(.58)}}
+    @media (max-width:268px) {.type {transform:scale(.5)}}
+    @media (prefers-reduced-motion:no-preference) {
+      /* Each line has four seconds to type, pause and erase. */
+      .line {animation:show 20s steps(1) var(--start) infinite}
+      .mask {animation:type 20s steps(var(--chars)) var(--start) infinite}
+      .caret {display:inline; animation:move 20s steps(var(--chars)) var(--start) infinite}
+      .caret rect {animation:blink .8s steps(1) infinite}
+      @keyframes show {0% {visibility:visible} 20%,100% {visibility:hidden}}
+      @keyframes type {0%,20%,100% {width:0} 6%,17.5% {width:var(--length)}}
+      @keyframes move {0%,20%,100% {transform:translateX(0)} 6%,17.5% {transform:translateX(var(--length))}}
+      @keyframes blink {55% {opacity:0}}
+    }
+  </style>
+  <svg x="50%" y="34" overflow="visible">
+    <g class="type">
+    <g class="line" transform="translate(-224 0)" style="--start:0s; --chars:32; --length:448px">
+      <clipPath id="line0"><rect class="mask" y="-24" width="448" height="34"/></clipPath>
+      <text clip-path="url(#line0)" textLength="448" lengthAdjust="spacingAndGlyphs">Estudante de Engenharia Elétrica</text>
+      <g class="caret"><rect x="3" y="-19" width="3" height="23"/></g>
+    </g>
+    <g class="line" transform="translate(-105 0)" style="--start:4s; --chars:15; --length:210px">
+      <clipPath id="line1"><rect class="mask" y="-24" width="210" height="34"/></clipPath>
+      <text clip-path="url(#line1)" textLength="210" lengthAdjust="spacingAndGlyphs">Membro do GIPAR</text>
+      <g class="caret"><rect x="3" y="-19" width="3" height="23"/></g>
+    </g>
+    <g class="line" transform="translate(-189 0)" style="--start:8s; --chars:27; --length:378px">
+      <clipPath id="line2"><rect class="mask" y="-24" width="378" height="34"/></clipPath>
+      <text clip-path="url(#line2)" textLength="378" lengthAdjust="spacingAndGlyphs">Automação com agentes de IA</text>
+      <g class="caret"><rect x="3" y="-19" width="3" height="23"/></g>
+    </g>
+    <g class="line" transform="translate(-224 0)" style="--start:12s; --chars:32; --length:448px">
+      <clipPath id="line3"><rect class="mask" y="-24" width="448" height="34"/></clipPath>
+      <text clip-path="url(#line3)" textLength="448" lengthAdjust="spacingAndGlyphs">Monitor de Equações Diferenciais</text>
+      <g class="caret"><rect x="3" y="-19" width="3" height="23"/></g>
+    </g>
+    <g class="line" transform="translate(-175 0)" style="--start:16s; --chars:25; --length:350px">
+      <clipPath id="line4"><rect class="mask" y="-24" width="350" height="34"/></clipPath>
+      <text clip-path="url(#line4)" textLength="350" lengthAdjust="spacingAndGlyphs">Membro estudantil do IEEE</text>
+      <g class="caret"><rect x="3" y="-19" width="3" height="23"/></g>
+    </g>
+    </g>
+  </svg>
+</svg>
