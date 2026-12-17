@@ -1,24 +1,29 @@
-# Olá! 👋 Sou estudante de Engenharia Elétrica no IFBA.
+<img src="assets/pedropss.png" width="100%" alt="PedroPSS • Engenharia Elétrica. Em uma oficina em pixel art, um engenheiro de terno e chapéu examina um chip com um braço robótico sob as luzes roxas da cidade.">
 
-Construo a ponte entre hardware e software. Meu foco está no desenvolvimento de sistemas embarcados, robótica autônoma e arquitetura backend. Gosto de atuar em toda a esteira do projeto: desde a montagem e simulação de circuitos físicos até a estruturação do banco de dados e APIs.
+Sou o **Pedro**, estudante de **Engenharia Elétrica no IFBA**. Gosto de acompanhar o caminho de um sinal, do circuito na bancada até o painel que mostra os dados.
 
-## 🛠️ O que eu estou construindo
+No **Projeto NARA**, trabalho na integração dos sistemas de uma **cadeira de rodas autônoma** com **ROS 2 Jazzy** e **micro-ROS**.
 
-* **Robótica Autônoma:** Desenvolvedor no **Projeto NARA** (Cadeira de Rodas Autônoma), focando na integração de sistemas robóticos com **ROS 2 Jazzy** e Micro-ROS.
-* **Sistemas Embarcados:** Trabalho com ESP32, NVIDIA Jetson, C++ e simulação de circuitos (LTspice). Recentemente concluí a Residência Embarcatech (160h).
-* **Backend & Dados:** Desenvolvimento de APIs em **FastAPI** (Python) e estruturação de consultas complexas em **MySQL/SQLite3** para dashboards de controle de equipamentos.
+### <img src="assets/bancada.svg" width="100%" height="44" alt="Na bancada">
 
-## 💻 Stack Principal
+**Embarcados e robótica** · Programo em C e C++, trabalho com ESP32 e NVIDIA Jetson e simulo circuitos no LTspice. Concluí a residência EmbarcaTech de 160 horas.
 
-* **Linguagens:** C++, Python, SQL, MATLAB, LaTeX
-* **Robótica & Hardware:** ROS 2 (Jazzy), Micro-ROS, ESP32, NVIDIA Jetson, LTspice
-* **Backend:** FastAPI, MySQL, SQLite3
-* **Infra & Ferramentas:** Linux, Docker, Git/GitHub
+**Backend e dados** · Desenvolvo APIs em Python com FastAPI e escrevo consultas SQL em MySQL e SQLite3 para painéis de controle de equipamentos.
 
-## 🎓 Academia & Comunidade
+**Outras ferramentas** · `Linux` `Docker` `Git` `GitHub` `MATLAB` `LaTeX`
 
-Sou ativo na pesquisa e no associativismo de engenharia:
+### <img src="assets/projetos.svg" width="100%" height="44" alt="Projetos">
 
-* **IEEE Student Member:** Membro de conselhos técnicos incluindo *Power & Energy Society*, *Sensors Council* e *Robotics*.
-* **Pesquisa:** Membro discente do GIPAR (Grupo de Inovação e Pesquisa em Automação e Robótica).
-* **Ensino:** Monitor de Equações Diferenciais Ordinárias (EDO).
+**[Contador na matriz de LEDs](https://github.com/pedrond654/Tarefa2_Aula_27-01_Interrupcoes)** · Na BitDogLab, os botões geram interrupções que alteram o dígito exibido na matriz 5×5.
+
+**[Semáforo com Raspberry Pi Pico](https://github.com/pedrond654/Semaforo_Atividade_Embarcatech)** · Programei o ciclo em C e [comparei a simulação com a placa real](https://youtu.be/rrfUoE4k218).
+
+**[Conversor de áudio em lote](https://github.com/pedrond654/Conversor-de-audio-universal)** · Um script em Python usa o FFmpeg para converter vários arquivos de uma vez.
+
+### <img src="assets/pesquisa.svg" width="100%" height="44" alt="Pesquisa e ensino">
+
+Faço parte do **GIPAR** (Grupo de Inovação e Pesquisa em Automação e Robótica) e sou monitor de **Equações Diferenciais Ordinárias**.
+
+Como membro estudantil do **IEEE**, participo da Power & Energy Society, do Sensors Council e de atividades de robótica.
+
+<img src="assets/noite.svg" width="100%" alt="">
