@@ -2,6 +2,8 @@
   <title>A cidade à noite</title>
   <style>
     @media (prefers-reduced-motion: no-preference) {
+      .carro { animation: avenida 9s linear infinite }
+      @keyframes avenida { 0% { transform: translate(319px,29px) } 68% { transform: translate(-76px,29px) } 68.01% { transform: translate(504px,29px) } 100% { transform: translate(319px,29px) } }
       .luzes { animation: brilhar 4s steps(4) infinite alternate }
       .reflexo { animation: brilhar 2.5s steps(3) infinite alternate-reverse }
       @keyframes brilhar { from { opacity:.4 } to { opacity:1 } }
@@ -76,7 +78,7 @@
   <use xlink:href="#poste" x="304" y="1"/>
   <use xlink:href="#poste" x="438" y="1"/>
   <!-- Sedã dos anos 40 -->
-  <g transform="translate(319 29)">
+  <g class="carro" transform="translate(319 29)">
     <path fill="#070110" d="M0 21v-4h2v-6h3V9h15V8h3V6h2V4h2V2h3V1h3V0h18v1h4v2h3v3h2v3h2v3h3v2h2v5h2v3H0z"/>
     <path fill="#481167" d="M2 11h22v2H2zM24 12h25v5H24zM26 18h21v1H26zM54 10h7v2h-7zM61 13h4v3h-4z"/>
     <path fill="#bc4dea" d="M0 18h8v2H0zM2 11h3v5H2zM5 9h16v1H5zM21 8h3v1h-3zM23 6h2v2h-2zM25 4h2v2h-2zM27 2h3v2h-3zM30 1h3v1h-3zM33 0h18v1H33zM51 1h4v1h-4zM55 3h3v1h-3zM58 6h2v1h-2zM60 9h2v1h-2zM23 11h32v1H23zM62 19h7v1h-7z"/>
